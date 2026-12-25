@@ -4,7 +4,7 @@
 - **Primary Focus:** UI/UX Design & Web Development
 - **Track:** Web Development & Design (verify against official offer letter)
 - **Portfolio:** https://muthu-vairavan-k-ui-ux-designer-portfolio.ai.studio
-- **LinkedIn:** https://www.linkedin.com/in/muthu-vairavan-kalyanasundharam25092005/
+- **LinkedIn:** https://www.linkedin.com/in/muthuvairavank
 
 ## Folder Structure
 Each task submission is organized in its own folder using the official Oasis Infobyte format:
